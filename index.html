@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adidas Bands — Home Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Live Stream Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar" role="region" aria-label="Live stream announcement">
+    <div class="container announcement-inner">
+      <p class="announcement-text">
+        LIVE RACE STREAM FROM GATOR NATIONALS IN SARASOTA, FL /
+        <a href="https://www.youtube.com/watch?v=FzaS0V_FCrI" target="_blank" rel="noopener noreferrer">WATCH NOW</a>
+      </p>
+      <button
+        type="button"
+        class="announcement-close"
+        id="closeAnnouncementBtn"
+        aria-label="Close announcement banner"
+      >
+        <img src="images/x-mark.png" alt="Close" />
+      </button>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="top">
+    <div class="header-top-wrap">
+      <div class="container header-top">
+        <a href="#top" class="brand-logo" aria-label="Adidas Home">
+          <img src="images/logo.png" alt="adidas" />
+        </a>
+
+        <div class="utility-actions">
+          <a href="#membership" class="btn-utility btn-membership">MEMBERSHIP</a>
+          <a href="#account" class="btn-utility btn-account">ACCOUNT</a>
+        </div>
+
+        <button
+          type="button"
+          class="burger-btn"
+          id="mobileMenuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+        >
+          <img src="images/burger-icon.png" alt="Menu" id="burgerIconImg" />
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop & Tablet Primary Navigation -->
+    <nav class="desktop-nav-wrap" aria-label="Primary Navigation">
+      <div class="container desktop-nav-inner">
+        <ul class="nav-list" id="desktopNavList">
+          <li class="nav-item has-dropdown">
+            <a href="#tracks" class="nav-link" aria-expanded="false">
+              OUR TRACKS
+              <img src="images/dropdown-arrow.png" alt="" class="nav-arrow" />
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="#long-shorts">Long Shorts</a></li>
+              <li><a href="#handle-grips">Handle Grips</a></li>
+              <li><a href="#stickers">Stickers</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#events" class="nav-link">FIND EVENTS</a>
+          </li>
+          <li class="nav-item">
+            <a href="#track-map" class="nav-link">TRACK MAP</a>
+          </li>
+          <li class="nav-item has-dropdown" id="shopDropdownItem">
+            <a href="#shop" class="nav-link" id="shopNavLink" aria-expanded="false">
+              SHOP
+              <img src="images/dropdown-arrow.png" alt="" class="nav-arrow" />
+            </a>
+            <ul class="dropdown-menu" id="shopDropdownMenu">
+              <li><a href="#sports-shoes">Sports Shoes</a></li>
+              <li><a href="#sports-garments">Sports Garments</a></li>
+              <li class="has-sub-dropdown">
+                <a href="#accessories">Accessories</a>
+                <ul class="sub-dropdown-menu">
+                  <li><a href="#long-shorts">Long Shorts</a></li>
+                  <li><a href="#handle-grips">Handle Grips</a></li>
+                  <li><a href="#stickers">Stickers</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">ABOUT US</a>
+          </li>
+        </ul>
+
+        <form class="header-search-form" id="headerSearchForm" role="search">
+          <input
+            type="search"
+            class="header-search-input"
+            id="headerSearchInput"
+            placeholder="Search"
+            aria-label="Search site"
+          />
+          <button type="submit" class="header-search-btn" aria-label="Submit search">
+            <img src="images/search-icon.png" alt="Search" />
+          </button>
+        </form>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+      <div class="mobile-search-box">
+        <input
+          type="search"
+          class="mobile-search-input"
+          id="mobileSearchInput"
+          placeholder="SEARCH"
+          aria-label="Search mobile"
+        />
+        <button type="button" class="mobile-search-btn" id="mobileSearchBtn" aria-label="Search">
+          <img src="images/search-icon.png" alt="Search" />
+        </button>
+      </div>
+
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-group">
+          <button
+            type="button"
+            class="mobile-nav-trigger active"
+            data-target="mobileSubTracks"
+            aria-expanded="true"
+          >
+            OUR TRACKS
+          </button>
+          <ul class="mobile-sub-list" id="mobileSubTracks">
+            <li><a href="#long-shorts">Long Shorts</a></li>
+            <li><a href="#handle-grips">Handle Grips</a></li>
+            <li><a href="#stickers">Stickers</a></li>
+          </ul>
+        </li>
+        <li><a href="#events" class="mobile-nav-link">FIND EVENTS</a></li>
+        <li><a href="#track-map" class="mobile-nav-link">TRACK MAP</a></li>
+        <li class="mobile-nav-group">
+          <button
+            type="button"
+            class="mobile-nav-trigger"
+            data-target="mobileSubShop"
+            aria-expanded="false"
+          >
+            SHOP
+          </button>
+          <ul class="mobile-sub-list" id="mobileSubShop" hidden>
+            <li><a href="#sports-shoes">Sports Shoes</a></li>
+            <li><a href="#sports-garments">Sports Garments</a></li>
+            <li><a href="#accessories">Accessories</a></li>
+          </ul>
+        </li>
+        <li><a href="#about" class="mobile-nav-link">ABOUT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Sub-Header Page Title & Reebok Partner Badge -->
+    <div class="page-title-bar">
+      <div class="container page-title-inner">
+        <h1 class="page-heading">HOME PAGE</h1>
+        <a href="#reebok" class="partner-badge" aria-label="Reebok Partner">
+          <span class="partner-caption">POWERED BY</span>
+          <img src="images/reebok-logo.png" alt="Reebok" />
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Slider Section -->
+    <section class="hero-section" aria-label="Featured Hero Banner">
+      <div class="hero-bg-layer" style="background-image: url('images/hero-bg.jpg');"></div>
+      <div class="hero-overlay"></div>
+
+      <button
+        type="button"
+        class="hero-arrow hero-prev"
+        id="heroPrevBtn"
+        aria-label="Previous hero slide"
+      >
+        <img src="images/hero-slider-leftt-arrow.png" alt="Previous" />
+      </button>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h2 class="hero-title" id="heroTitle">GET READY FOR NEW ADIDAS BANDS</h2>
+          <p class="hero-desc" id="heroDesc">
+            Adidas tracks all begin with a starting gate and end with a finish line, but everything in between varies from track to track. Because no two tracks are alike, this action sport keeps you on your toes wherever you are racing.
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-video-box">
+            <button
+              type="button"
+              class="video-play-trigger"
+              id="openVideoModalBtn"
+              data-youtube-id="FzaS0V_FCrI"
+              data-youtube-url="https://www.youtube.com/watch?v=FzaS0V_FCrI"
+              aria-label="Play featured shoe video"
+            >
+              <img
+                src="images/video-thumbnail-img.png"
+                alt="Featured Adidas Shoe"
+                class="hero-shoe-img"
+                id="heroShoeImg"
+              />
+              <span class="play-badge" aria-hidden="true">
+                <img src="images/play-icon.png" alt="" />
+              </span>
+            </button>
+            <a
+              href="https://www.youtube.com/watch?v=FzaS0V_FCrI"
+              id="heroShoeYoutubeLink"
+              class="hero-yt-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Watch on YouTube &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        class="hero-arrow hero-next"
+        id="heroNextBtn"
+        aria-label="Next hero slide"
+      >
+        <img src="images/hero-slider-right-arrow.png" alt="Next" />
+      </button>
+
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero slide pagination">
+        <button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+        <button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Main Two-Column Content + Sidebar -->
+    <div class="main-body-wrap">
+      <div class="container main-layout">
+        <!-- Main Column -->
+        <div class="main-column">
+          <!-- Product Thumbnail Carousel -->
+          <section class="product-carousel-section" aria-label="Product Showcase Carousel">
+            <button
+              type="button"
+              class="thumb-arrow thumb-prev"
+              id="thumbPrevBtn"
+              aria-label="Previous product thumbnails"
+            >
+              <img src="images/hero-slider-leftt-arrow.png" alt="Previous" />
+            </button>
+
+            <div class="thumb-viewport">
+              <div class="thumb-track" id="thumbTrack">
+                <article class="thumb-card">
+                  <img src="images/slider-thumbnail-3.png" alt="White & Charcoal Runner" />
+                </article>
+                <article class="thumb-card">
+                  <img src="images/slider-thumbnail-3.png" alt="Classic White Training Shoe" />
+                </article>
+                <article class="thumb-card">
+                  <img src="images/slider-thumbnail-2.png" alt="Navy & Orange Athletic Shoe" />
+                </article>
+                <article class="thumb-card">
+                  <img src="images/slider-thumbnail-1.png" alt="Lime & Black Performance Shoe" />
+                </article>
+                <article class="thumb-card">
+                  <img src="images/image%202.png" alt="Teal & Navy Track Shoe" />
+                </article>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="thumb-arrow thumb-next"
+              id="thumbNextBtn"
+              aria-label="Next product thumbnails"
+            >
+              <img src="images/hero-slider-right-arrow.png" alt="Next" />
+            </button>
+
+            <div class="thumb-dots" id="thumbDots" aria-label="Product carousel pagination"></div>
+          </section>
+
+          <!-- 3-Column Feature Cards -->
+          <section class="promo-cards-grid" aria-label="Championship Highlights">
+            <article class="promo-card">
+              <div class="promo-img-box">
+                <img src="images/image%202.png" alt="2019 National Champions Crowned at Reebok" />
+              </div>
+              <div class="promo-card-body">
+                <h3 class="promo-card-title">2019 NATIONAL CHAMPIONS CROWNED AT REEBOK</h3>
+                <p class="promo-card-text">
+                  Membership has its perks. Joining ADIDAS means you can race at your local tracks.
+                </p>
+                <a href="#article-1" class="btn-read-more">READ MORE</a>
+              </div>
+            </article>
+
+            <article class="promo-card">
+              <div class="promo-img-box">
+                <img src="images/image%202.png" alt="2019 National Champions" />
+              </div>
+              <div class="promo-card-body">
+                <h3 class="promo-card-title">2019 NATIONAL CHAMPIONS</h3>
+                <p class="promo-card-text">
+                  Discover top track performances and season standings across national qualifiers.
+                </p>
+                <a href="#article-2" class="btn-read-more">READ MORE</a>
+              </div>
+            </article>
+
+            <article class="promo-card">
+              <div class="promo-img-box">
+                <img src="images/image%202.png" alt="2019 National Champion Crowned at Reebok" />
+              </div>
+              <div class="promo-card-body">
+                <h3 class="promo-card-title">2019 NATIONAL CHAMPION CROWNED AT REEBOK</h3>
+                <p class="promo-card-text">
+                  Membership has its perks. Joining ADIDAS means you can race at your local tracks.
+                </p>
+                <a href="#article-3" class="btn-read-more">READ MORE</a>
+              </div>
+            </article>
+          </section>
+
+          <!-- Angled / Split Showcase Banner (Zig-Zag) -->
+          <section class="zigzag-showcase" aria-label="Featured Event Spotlights">
+            <div class="zigzag-row zigzag-row-top">
+              <div class="zigzag-media">
+                <img src="images/zig-zag-img-1.jpg" alt="Cleats hanging on track fence" />
+              </div>
+              <div class="zigzag-panel zigzag-panel-green">
+                <h3>2019 NATIONAL CHAMPIONS CROWNED AT REEBOK</h3>
+                <p>
+                  Membership has its perks. Joining ADIDAS means you can race at your local tracks.
+                </p>
+              </div>
+            </div>
+
+            <div class="zigzag-row zigzag-row-bottom">
+              <div class="zigzag-panel zigzag-panel-dark">
+                <h3>2019 NATIONAL CHAMPIONS CROWNED AT REEBOK</h3>
+                <p>
+                  Membership has its perks. Joining ADIDAS means you can race at your local tracks.
+                </p>
+              </div>
+              <div class="zigzag-media zigzag-media-right">
+                <img src="images/zig-zag-img-2.png" alt="Predator cleats lineup" />
+              </div>
+            </div>
+          </section>
+
+          <!-- Tabbed Section -->
+          <section class="tabs-section" aria-label="Match Information Tabs">
+            <div class="tab-headers" role="tablist">
+              <button
+                type="button"
+                class="tab-btn active"
+                role="tab"
+                id="tab-match-info"
+                aria-selected="true"
+                aria-controls="panel-match-info"
+              >
+                Match Info
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-match-results"
+                aria-selected="false"
+                aria-controls="panel-match-results"
+              >
+                Match Results
+              </button>
+              <button
+                type="button"
+                class="tab-btn"
+                role="tab"
+                id="tab-match-schedule"
+                aria-selected="false"
+                aria-controls="panel-match-schedule"
+              >
+                Match Schedule
+              </button>
+            </div>
+
+            <div class="tab-body">
+              <div
+                class="tab-panel active"
+                id="panel-match-info"
+                role="tabpanel"
+                aria-labelledby="tab-match-info"
+              >
+                <p>
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc.
+                </p>
+                <p>
+                  Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit.
+                </p>
+              </div>
+
+              <div
+                class="tab-panel"
+                id="panel-match-results"
+                role="tabpanel"
+                aria-labelledby="tab-match-results"
+                hidden
+              >
+                <p>
+                  Heat 1 finished with tight gate splits across all divisions, setting fast lap benchmarks on the main straightaway. Final podium standings are verified after official timing review.
+                </p>
+                <p>
+                  Check individual rider lap times and qualifying placements for the latest Sarasota regional heats.
+                </p>
+              </div>
+
+              <div
+                class="tab-panel"
+                id="panel-match-schedule"
+                role="tabpanel"
+                aria-labelledby="tab-match-schedule"
+                hidden
+              >
+                <p>
+                  Practice gates open at 8:00 AM local time, followed by qualifying rounds at 10:30 AM and championship finals at 2:00 PM.
+                </p>
+                <p>
+                  Weather updates and gate call announcements are posted live at the track staging area.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Accordion Section -->
+          <section class="accordion-section" aria-label="Frequently Asked Questions">
+            <div class="accordion-item is-open">
+              <button type="button" class="accordion-trigger" aria-expanded="true">
+                <span>Alii proelis armi curupti i samvid. Posuit sitkarda trutsket.</span>
+                <img src="images/accordions-dropdown-arrow.png" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Vivamus suscipit tortor eget felis porttitor volutpat. Curabitur aliquet quam id dui posuere blandit. Nulla quis lorem ut libero malesuada feugiat. Donec rutrum congue leo eget malesuada. Quisque velit nisi, pretium ut lacinia in, elementum id enim.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Gåddig vöktar bodilisa, sprita att pua. Bev dähet därrn rutar.</span>
+                <img src="images/accordions-dropdown-arrow.png" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>
+                  Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Saffo resa spegelå gigt. All provis om curupt i samvid. Posuit sitkarda trutsket.</span>
+                <img src="images/accordions-dropdown-arrow.png" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>
+                  Pellentesque in ipsum id orci porta dapibus. Proin eget tortor risus. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Tovren sperade. Miskret ketsvade. Kusinde dot k trist. I pessade tid trallskik.</span>
+                <img src="images/accordions-dropdown-arrow.png" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>
+                  Donec sollicitudin molestie malesuada. Nulla porttitor accumsan tincidunt. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Tekede arda plar inte mung. Nigen vönde teig i tursis vridat midrasn. Sus plåtväde.</span>
+                <img src="images/accordions-dropdown-arrow.png" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-panel" hidden>
+                <p>
+                  Cras ultricies ligula sed magna dictum porta. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar-column" aria-label="Sidebar">
+          <!-- Search Widget -->
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Search</h2>
+            <form class="sidebar-search-form" id="sidebarSearchForm">
+              <input
+                type="text"
+                class="sidebar-search-input"
+                id="sidebarSearchInput"
+                placeholder="Enter keyword"
+                aria-label="Enter keyword"
+              />
+              <button type="submit" class="btn-sidebar-search">SEARCH</button>
+            </form>
+          </div>
+
+          <!-- Events Widget -->
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">EVENTS</h2>
+            <ol class="events-list">
+              <li class="event-item">
+                <span class="event-num">1</span>
+                <div class="event-meta">
+                  <strong class="event-name">SHOW IN USA</strong>
+                  <span class="event-loc">USA</span>
+                </div>
+              </li>
+              <li class="event-item">
+                <span class="event-num">2</span>
+                <div class="event-meta">
+                  <strong class="event-name">ADIDAS SHOW IN USA</strong>
+                  <span class="event-loc">USA</span>
+                </div>
+              </li>
+              <li class="event-item">
+                <span class="event-num">3</span>
+                <div class="event-meta">
+                  <strong class="event-name">ADIDAS SHOW</strong>
+                  <span class="event-loc">USA</span>
+                </div>
+              </li>
+              <li class="event-item">
+                <span class="event-num">4</span>
+                <div class="event-meta">
+                  <strong class="event-name">ADIDAS IN USA</strong>
+                  <span class="event-loc">USA</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Categories Link List Widget -->
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Categories</h2>
+            <ul class="category-link-list">
+              <li><a href="#cat-sports-shoes">&rsaquo; Sports Shoes</a></li>
+              <li><a href="#cat-sports-garments">&rsaquo; Sports Garments</a></li>
+              <li><a href="#cat-sports-goods">&rsaquo; Sports Goods</a></li>
+              <li><a href="#cat-leather-garments">&rsaquo; Leather Garments</a></li>
+              <li><a href="#cat-accessories">&rsaquo; Accessories</a></li>
+            </ul>
+          </div>
+
+          <!-- Categories Tag Pills Widget -->
+          <div class="sidebar-box">
+            <h2 class="sidebar-heading">Categories</h2>
+            <div class="category-tags">
+              <a href="#tag-sports" class="tag-pill">Sports</a>
+              <a href="#tag-garments" class="tag-pill">Garments</a>
+              <a href="#tag-goods" class="tag-pill">Goods</a>
+              <a href="#tag-accessories" class="tag-pill">Accessories</a>
+              <a href="#tag-sports-2" class="tag-pill">Sports</a>
+              <a href="#tag-garments-2" class="tag-pill">Garments</a>
+              <a href="#tag-accessories-2" class="tag-pill">Accessories</a>
+              <a href="#tag-sports-3" class="tag-pill">Sports</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Get In Touch Contact Section -->
+    <section class="contact-section" id="contact" aria-label="Get In Touch With Us">
+      <div class="container contact-inner">
+        <h2 class="contact-heading">GET IN TOUCH WITH US</h2>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="contactName">NAME</label>
+              <input type="text" id="contactName" name="name" placeholder="Enter name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">EMAIL</label>
+              <input type="email" id="contactEmail" name="email" placeholder="Enter email" required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="contactCountry">COUNTRY</label>
+              <select id="contactCountry" name="country">
+                <option value="USA" selected>USA</option>
+                <option value="Pakistan">Pakistan</option>
+                <option value="United Arab Emirates">United Arab Emirates</option>
+                <option value="Saudi Arabia">Saudi Arabia</option>
+                <option value="South Africa">South Africa</option>
+                <option value="South Korea">South Korea</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contactState">STATE</label>
+              <input type="text" id="contactState" name="state" placeholder="USA" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <span class="form-label-block">GENDER</span>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Male" checked />
+                <span>Male</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Female" />
+                <span>Female</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Other" />
+                <span>Other</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Message"></textarea>
+          </div>
+
+          <div class="form-submit-wrap">
+            <button type="submit" class="btn-submit-form">SUBMIT</button>
+          </div>
+
+          <p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#tracks">OUR TRACKS</a>
+        <span>/</span>
+        <a href="#events">FIND EVENTS</a>
+        <span>/</span>
+        <a href="#track-map">TRACK MAP</a>
+        <span>/</span>
+        <a href="#shop">SHOP</a>
+        <span>/</span>
+        <a href="#about">ABOUT US</a>
+      </nav>
+
+      <div class="social-links" aria-label="Social Media Links">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <img src="images/facebook-icon.png" alt="Facebook" />
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+          <img src="images/twitter-icon.png" alt="Twitter" />
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <img src="images/instagram-icon.png" alt="Instagram" />
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="images/linkedin-icon.png" alt="LinkedIn" />
+        </a>
+      </div>
+
+      <p class="copyright">&copy; Copyright 2020 Adidas</p>
+    </div>
+  </footer>
+
+  <!-- Video Modal Popup -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="video-modal-backdrop" id="videoModalBackdrop"></div>
+    <div class="video-modal-dialog">
+      <div class="new-ribbon" aria-hidden="true">new</div>
+      <button type="button" class="video-modal-close" id="closeVideoModalBtn" aria-label="Close video modal">
+        <img src="images/menu-close-icon.png" alt="Close" />
+      </button>
+
+      <h2 class="visually-hidden" id="videoModalTitle">Featured Adidas Video</h2>
+
+      <div class="video-player-frame" id="videoPlayerContainer">
+        <!-- YouTube iframe injected by script.js when opened -->
+      </div>
+
+      <div class="video-modal-footer">
+        <a
+          href="https://www.youtube.com/watch?v=FzaS0V_FCrI"
+          id="youtubeExternalLink"
+          class="youtube-watch-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Watch on YouTube &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
